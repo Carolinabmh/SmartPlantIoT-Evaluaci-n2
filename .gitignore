@@ -1,0 +1,32 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Archivos generados por Android Studio
+.idea/
+.kotlin/
+.gradle/
+build/
+local.properties
+
+# Archivos de compilacion
+*.apk
+*.aab
+
+# Archivos privados
+*.jks
+*.keystore
+.env
+keystore.properties
